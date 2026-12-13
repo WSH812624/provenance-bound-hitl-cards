@@ -1,0 +1,11 @@
+[project]
+name = "provenance-bound-hitl-cards"
+version = "0.1.0"
+description = "Event-scoped, provenance-bound Human-in-the-Loop (HITL) confirmation card and inference receipt protocol with openJiuwen AgentRail."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

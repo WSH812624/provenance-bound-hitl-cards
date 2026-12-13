@@ -1,0 +1,24 @@
+{
+  "package_type": "plugin",
+  "id": "provenance-bound-hitl-cards",
+  "name": "provenance-bound-hitl-cards",
+  "display_name": "Provenance-Bound HITL Confirmation Cards",
+  "version": "0.1.0",
+  "description": "面向 openJiuwen 的事件绑定与来源隔离人机确认卡（HITL Confirmation Cards）及推断回执协议与 AgentRail：服务端主导对话事件作用域（话题切换与混杂消息闭环拒收）、严格隔离用户原话（user_quote）与助手推断（assistant_inference，单卡最多一条且必挂 SHA-256 源句）、确认卡加密绑定 (thread, event, cycle, generation, message_id, display_sha256, ttl) 防过期错认与篡改、暂停/风险态不消耗挂起回执、争议自动撤销推断（revoked=True）及后续撤回动态失效校验，适配病历摘要确认、合同条款核对、方案审批等高敏人机协同流程。源码仓库：https://github.com/WSH812624/provenance-bound-hitl-cards",
+  "tags": [
+    "hitl",
+    "confirmation-card",
+    "provenance",
+    "audit",
+    "guardrail",
+    "rail"
+  ],
+  "license": "Apache-2.0",
+  "repository": "https://github.com/WSH812624/provenance-bound-hitl-cards",
+  "rails": [
+    {
+      "file": "rail.py",
+      "class": "ProvenanceBoundHitlCardRail"
+    }
+  ]
+}
